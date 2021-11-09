@@ -5,7 +5,7 @@
 **SimMEEG (MATLAB)**
 Brain Network Functional Connectivity (FC) Simulator
 
-**Update (June 1, 2021): **SimMEEG (v2.1a) is now integrated into “Brainstorm” Neuroimaging software: [http://neuroimage.usc.edu/brainstorm](http://neuroimage.usc.edu/brainstorm)
+**Update (Nov 9, 2021): **SimMEEG (v2.1.1) is now integrated into “Brainstorm” Neuroimaging software: [http://neuroimage.usc.edu/brainstorm](http://neuroimage.usc.edu/brainstorm)
 
 **Update (Feb 7, 2021): **New version of SimMEEG (v2.1a)
 
@@ -28,7 +28,7 @@ Note: SimMEEG has only been tested in Windows 8/10. You might need to install so
 3. place these folders in a directory on your computer, e.g., "c:\data\SimMEEG\"
 4. open Matlab 2020a or later
 5. at Matlab command line type >> cd('c:\data\SimMEEG\' )
-6. to start SimMEEG, type  >> SimMEEG_v21a.m
+6. to start SimMEEG, type  >> SimMEEG_GUI.m
 7. when prompted select a "data" folder where data will be saved, e.g., 'c:\data\SimMEEG\data\'
 8. when prompted select the "anatomy"  folder, e.g., 'c:\data\SimMEEG\anatomy\'
 9. when prompted select the "Field Trip" folder,  e.g., 'c:\data\SimMEEG\fieldtrip-20200911\'
