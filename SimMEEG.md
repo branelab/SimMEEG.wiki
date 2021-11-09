@@ -5,7 +5,7 @@
 **SimMEEG (MATLAB)**
 Brain Network Functional Connectivity (FC) Simulator
 
-**Update (June 1, 2021): **SimMEEG (v2.1a) is now integrated into “Brainstorm” Neuroimaging software: neuroimage.usc.edu/brainstorm
+**Update (June 1, 2021): **SimMEEG (v2.1a) is now integrated into “Brainstorm” Neuroimaging software: [http://neuroimage.usc.edu/brainstorm](http://neuroimage.usc.edu/brainstorm)
 
 **Update (Feb 7, 2021): **New version of SimMEEG (v2.1a)
 
