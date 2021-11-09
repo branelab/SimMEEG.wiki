@@ -23,16 +23,16 @@ Note: SimMEEG has only been tested in Windows 8/10. You might need to install so
 
 **Installation for use within Matlab:**
 
-> download all files from Github link above and place them in a folder  called "c:\data\SimMEEG\"
-> download the folders "anatomy" and "fieldtrip-20200911" from google-drive links above.
-> place these folders in a directory on your computer, e.g., "c:\data\SimMEEG\"
-> open Matlab 2020a or later
-> at Matlab command line type >> cd('c:\data\SimMEEG\' )
-> to start SimMEEG, type  >> SimMEEG_v21a.m
-> when prompted select a "data" folder where data will be saved, e.g., 'c:\data\SimMEEG\data\'
-> when prompted select the "anatomy"  folder, e.g., 'c:\data\SimMEEG\anatomy\'
-> when prompted select the "Field Trip" folder,  e.g., 'c:\data\SimMEEG\fieldtrip-20200911\'
-> Follow the video tutorial below and enjoy simulating MEG and EEG data!
+1. download all files from Github link above and place them in a folder  called "c:\data\SimMEEG\"
+2. download the folders "anatomy" and "fieldtrip-20200911" from google-drive links above.
+3. place these folders in a directory on your computer, e.g., "c:\data\SimMEEG\"
+4. open Matlab 2020a or later
+5. at Matlab command line type >> cd('c:\data\SimMEEG\' )
+6. to start SimMEEG, type  >> SimMEEG_v21a.m
+7. when prompted select a "data" folder where data will be saved, e.g., 'c:\data\SimMEEG\data\'
+8. when prompted select the "anatomy"  folder, e.g., 'c:\data\SimMEEG\anatomy\'
+9. when prompted select the "Field Trip" folder,  e.g., 'c:\data\SimMEEG\fieldtrip-20200911\'
+10. Follow the video tutorial below and enjoy simulating MEG and EEG data!
 
 **### Highlights of SimMEEG**
 [https://youtu.be/7_9x80zHzmA](https://youtu.be/7_9x80zHzmA)
