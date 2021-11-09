@@ -1,5 +1,7 @@
 **Welcome to the SimMEEG wiki!**
 
+![](https://med-fom-audiology.sites.olt.ubc.ca/files/2020/11/SimMEEG_logo-360x286.png)
+
 **SimMEEG (MATLAB)**
 Brain Network Functional Connectivity (FC) Simulator
 
